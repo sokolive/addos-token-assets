@@ -1,7 +1,7 @@
 {
   "name": "ADDOS",
   "description": "The governance and utility token powering the development",
-  "image": "https://raw.githubusercontent.com/sokolive/addos-token-assets/70b5a134893c4f4106995763f15d5d59db678413/logo.png",
+  "image": "https://raw.githubusercontent.com/sokolive/addos-token-assets/refs/heads/main/logo.png",
   "symbol": "ADDOS",
-  "decimals": "5"
+  "decimals": "9"
 }
